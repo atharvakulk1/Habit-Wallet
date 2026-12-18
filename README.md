@@ -12,10 +12,9 @@ Research → Insights → Prioritisation → AI behaviour design → Prototype �
 
 ## Progress
 - [x] Problem defined
-- [ ] User interviews
-- [ ] Insights and persona
+- [x] User interviews
+- [x] Insights and persona
 - [ ] RICE prioritisation
-- [ ] AI behaviour spec
 - [ ] Prototype
 - [ ] User validation
 - [ ] PRD
